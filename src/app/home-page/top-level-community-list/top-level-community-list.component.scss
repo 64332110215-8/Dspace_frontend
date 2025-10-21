@@ -1,0 +1,27 @@
+.background{
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: #ffff;
+}
+
+:host ::ng-deep ds-viewable-collection {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+:host ::ng-deep ds-viewable-collection h2 {
+  font-weight: bold;
+}
+
+:host ::ng-deep ds-viewable-collection .item-card {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* top-home.component.scss */
+:host ::ng-deep ds-object-list ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+}
+

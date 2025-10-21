@@ -1,0 +1,30 @@
+:host {
+  .footer-container {
+    background-color: #f5b16e;
+    width: 100%;
+    height: auto;
+    padding: .5rem;
+    box-sizing: border-box;
+  }
+  .box{
+    margin-top: 1.5rem;
+    margin-left: 3rem;
+  }
+  h4{
+    color: #000;
+  }
+  a{
+    list-style: none;
+    color: #000;
+  }
+  .phone,.emall {
+    margin-top: .5rem;
+    display: flex;          
+    align-items: center;     
+    gap: 3px;               
+}
+.phone, .phone i,
+.emall span, .emall i {
+  color: #000;
+}
+}
