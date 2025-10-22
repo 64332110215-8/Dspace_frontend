@@ -1,0 +1,4 @@
+config/config.prod.yml host set เป็น ip เครื่องที่ลงbackend (เดิมset ไว้เป็น 172.25.10.66)
+
+step1 docker-compose build
+step2 docker-compose up -d
