@@ -1,4 +1,4 @@
-config/config.prod.yml host set เป็น ip เครื่องที่ลงbackend (เดิมset ไว้เป็น 172.25.10.66)
+config/config.example.yml copyแล้วเปลี่ยนชื่อเป็น config.prod.yml set hostเป็น ip ของเครื่องที่ลงbackend
 
 step1 docker-compose build
 step2 docker-compose up -d
