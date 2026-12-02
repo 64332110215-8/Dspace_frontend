@@ -1,4 +1,0 @@
-config/config.prod.yml set localhostเป็น ip ของเครื่องที่ลงbackend
-
-step1 docker-compose build
-step2 docker-compose up -d
